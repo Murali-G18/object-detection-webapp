@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Object Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Real-Time Object Detection</h1>
+        <div class="detection-area">
+            <img src="{{ url_for('video_feed') }}" alt="Live Object Detection">
+        </div>
+        <div class="stats">
+            <h2>Detection Statistics</h2>
+            <div id="object-counts"></div>
+        </div>
+        <div class="controls">
+            <button id="start-btn">Start Detection</button>
+            <button id="stop-btn">Stop Detection</button>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
